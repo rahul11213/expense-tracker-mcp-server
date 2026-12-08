@@ -7,7 +7,9 @@ authors = [
     { name = "rahul123", email = "rahulmangu86@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastmcp>=4.2.7",
+]
 
 [project.scripts]
 remote-expense-tracker = "remote_expense_tracker:main"
